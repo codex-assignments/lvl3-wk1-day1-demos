@@ -1,0 +1,21 @@
+{
+  "name": "lvl3-wk1-day1-demos",
+  "version": "1.0.0",
+  "description": "level 3 week 1 day 1 - examples from in class",
+  "homepage": "https://github.com/codex-assignments/lvl3-wk1-day1-demos#readme",
+  "bugs": {
+    "url": "https://github.com/codex-assignments/lvl3-wk1-day1-demos/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codex-assignments/lvl3-wk1-day1-demos.git"
+  },
+  "license": "ISC",
+  "author": "Ashley Flynn",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  }
+}
